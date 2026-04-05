@@ -8,9 +8,18 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-inter)", "sans-serif"],
+        display: ["var(--font-playfair)", "serif"],
+      },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        brand: {
+          gold: "#C9A96E",
+          cream: "#F5EDE0",
+          rose: "#8B5E52",
+          dark: "#1A1A2E",
+          light: "#FAFAF8",
+        },
       },
     },
   },
